@@ -3,8 +3,8 @@ import { it, expect } from 'vitest';
 import Avatar from './Avatar.jsx';
 
 it('shows initials when there is no photo', () => {
-  render(<Avatar name="Raymond El-Helou" url={null} />);
-  expect(screen.getByRole('img', { name: 'Raymond El-Helou' })).toHaveTextContent('RE');
+  render(<Avatar name="Wadih Tawk" url={null} />);
+  expect(screen.getByRole('img', { name: 'Wadih Tawk' })).toHaveTextContent('WT');
 });
 
 it('shows the photo from the API when there is one', () => {

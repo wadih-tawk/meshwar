@@ -7,7 +7,9 @@ A weather-aware outing planner for students in Lebanon. Save a hike, a beach day
 **Live app:** https://meshwar-rho.vercel.app
 **Live API:** https://meshwar-api-l824.onrender.com (health check: https://meshwar-api-l824.onrender.com/api/health). The API runs on Render's free tier, which sleeps after 15 idle minutes, so the first request can take up to a minute.
 
-**Team:** Wadih Tawk, Alex Achkar, Raymond El-Helou
+**Team:** Wadih Tawk, Alex Achkar
+
+**Presented version:** the code shown at the demo on 27 November 2026 is the tag [`milestone-4`](https://github.com/wadih-tawk/meshwar/tree/milestone-4) (commit `8d15060`). The only change after it is the team list.
 
 ## Features
 
